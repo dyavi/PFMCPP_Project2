@@ -66,11 +66,33 @@ void variableDeclarations()
 {
     //example:
     int number = 2; //declaration of a variable named "number", that uses the primitive type 'int', and the variable's initial value is '2'
-    float money = 100.0f;
-    char letter = 'a';
-    bool hasMoney = true;
+    
+    int synthOscillatorType = 0;
+    int synthWaveform = 1;
+    int synthFilterType = 2;
 
-    ignoreUnused(number, letter, money, hasMoney); //passing each variable declared to the ignoreUnused() function
+    unsigned int synthSampleRate = 44100;
+    unsigned int synthBufferSize = 512;
+    unsigned int synthBlockSize = 128;
+
+    float synthDelayTime = 0.5f;
+    float synthFeedback = 0.75f;
+    float synthMixValue = 0.5f;
+
+    double synthCutoffFrequency = 1000.0;
+    double synthResonance = 0.7;
+    double synthGain = 0.5;
+
+    bool synthIsOn = true;
+    bool synthDelayIsBypassed = false;
+    bool synthFilterIsBypassed = false;
+    
+
+    char synthBrandMoog = 'M';
+    char synthBrandRoland = 'R';
+    char synthBrandKorg = 'K';
+    
+    ignoreUnused(number, synthOscillatorType, synthWaveform, synthFilterType, synthSampleRate, synthBufferSize, synthBlockSize, synthDelayTime, synthFeedback, synthMixValue, synthCutoffFrequency, synthResonance, synthGain, synthIsOn, synthDelayIsBypassed, synthFilterIsBypassed, synthBrandMoog, synthBrandRoland, synthBrandKorg); //passing each variable declared to the ignoreUnused() function
 }
 
 /*
